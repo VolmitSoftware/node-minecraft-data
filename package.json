@@ -1,6 +1,6 @@
 {
   "name": "minecraft-data",
-  "version": "3.119.0+multiplexor.26.4",
+  "version": "3.119.0+multiplexor.26.4.1",
   "description": "Provide easy access to minecraft data in node.js",
   "main": "index.js",
   "tonicExampleFilename": "example.js",
@@ -40,5 +40,5 @@
     "standard": "^17.0.0",
     "typescript": "~5.9.2"
   },
-  "minecraftDataRevision": "a2dc0aedf163d9aa386d9acc1b8d5ff3448113f8"
+  "minecraftDataRevision": "df944ad54d0501e65eff6936de37de2a8c6a0259"
 }

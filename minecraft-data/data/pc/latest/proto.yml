@@ -1,4 +1,4 @@
-!version: 26.4
+!version: 26.4.1
 !StartDocs: true
 
 ^types:
@@ -3003,7 +3003,9 @@
    ## (Store Cookie is Common)
    packet_swing_animation:
       entityId: varint
-      hand: varint
+      hand: varint =>
+         - main_hand
+         - off_hand
       animationType: varint
       duration: varint
    # MC: ClientboundSystemChatPacket
@@ -3796,7 +3798,9 @@
       item: UntrustedSlot
    # MC: ServerboundSetGameRulePacket
    packet_set_game_rule:
-      entries: GameRule[]varint
+      entries: []varint
+         ruleId: varint # minecraft:game_rule registry
+         value: string
    # MC: ServerboundSetJigsawBlockPacket
    packet_update_jigsaw_block:
       location: position

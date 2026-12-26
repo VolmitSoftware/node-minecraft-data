@@ -1222,9 +1222,6 @@ declare namespace MinecraftData {
     /** `1.14 - latest`
      * this is when the end_crystal's entity name is end_crystal */
     "enderCrystalNameNoCapsWithUnderscore": boolean;
-    /** `1.21.6 - latest`
-     * entity_action packet uses string mappings instead of numeric actionId */
-    "entityActionUsesStringMapper": boolean;
     /** `1.8 - 1.10.2`
      * entity names are in camel case */
     "entityCamelCase": boolean;
